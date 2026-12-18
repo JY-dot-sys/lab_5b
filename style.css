@@ -1,0 +1,233 @@
+
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f3e8ff, #e8edff);
+    color: #40364d;
+    min-height: 100vh;
+    margin: 0;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #7953b3;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Form container */
+form {
+    background: #ffffff;
+    max-width: 420px;
+    margin: 25px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(100, 70, 150, 0.12);
+    text-align: left;
+}
+
+/* Form labels */
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #554667;
+}
+
+/* Input fields */
+input:not([type="submit"]):not([type="button"]):not([type="hidden"]),
+select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #ddd2ee;
+    border-radius: 9px;
+    background: #fcfaff;
+    font-size: 15px;
+    color: #40364d;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #a78bda;
+    box-shadow: 0 0 0 3px #eee5ff;
+}
+
+/* Buttons */
+button,
+input[type="submit"],
+input[type="button"] {
+    background: #9472ce;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form > button,
+form > input[type="submit"] {
+    width: 100%;
+    margin-top: 8px;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: #7953b3;
+}
+
+/* Links */
+a {
+    color: #7953b3;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #54338a;
+    text-decoration: underline;
+}
+
+/* User table */
+table {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    border: none;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(100, 70, 150, 0.12);
+}
+
+th {
+    background: #9472ce;
+    color: white;
+    padding: 18px;
+    border: none;
+    font-weight: 600;
+}
+
+td {
+    padding: 16px;
+    border: none;
+    border-bottom: 1px solid #eee7f7;
+}
+
+tr:nth-child(even) td {
+    background: #faf7ff;
+}
+
+tr:hover td {
+    background: #f0e8fc;
+}
+
+/* Update button */
+td a {
+    display: inline-block;
+    background: #e9ddfa;
+    color: #7953b3;
+    padding: 8px 15px;
+    border-radius: 7px;
+    margin: 3px;
+    font-size: 13px;
+}
+
+td a:hover {
+    background: #d8c5f3;
+    text-decoration: none;
+}
+
+/* Delete form and button */
+td form {
+    display: inline-block;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin: 3px;
+    border-radius: 0;
+    width: auto;
+}
+
+td button,
+td input[type="submit"],
+a[href*="delete.php"] {
+    background: #ffe1e6;
+    color: #bd5267;
+    padding: 8px 15px;
+    margin: 0;
+    font-size: 13px;
+    border-radius: 7px;
+    width: auto;
+}
+
+td button:hover,
+td input[type="submit"]:hover,
+a[href*="delete.php"]:hover {
+    background: #f7becb;
+}
+
+/* Logout */
+a[href*="logout.php"] {
+    display: inline-block;
+    background: #9472ce;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Messages */
+p {
+    line-height: 1.6;
+}
+
+.error {
+    color: #c84b63;
+    background: #ffe8ed;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.success {
+    color: #397a55;
+    background: #e2f6e9;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 10px;
+    }
+
+    form {
+        padding: 22px;
+        width: 95%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px 5px;
+    }
+}
